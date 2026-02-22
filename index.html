@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kalbimin Tək Sahibi</title>
+
+<style>
+body{
+    margin:0;
+    background:url("fon.jpg") no-repeat center center fixed;
+    background-size:cover;
+    font-family:Arial, sans-serif;
+    text-align:center;
+    color:white;
+}
+
+.overlay{
+    background:rgba(0,0,0,0.6);
+    min-height:100vh;
+    padding:60px 20px;
+}
+
+h1{
+    font-size:28px;
+}
+
+button{
+    padding:12px 25px;
+    margin-top:20px;
+    font-size:16px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:pink;
+}
+
+#photoSection{
+    display:none;
+    margin-top:30px;
+}
+
+#photoSection img{
+    width:300px;
+    border-radius:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<h1>Bu sayt kalbimin tek sahibineeeee 🫠🤍</h1>
+
+<p style="margin-top:40px;">Buna basss 👇</p>
+
+<button onclick="toggleMusic()">Mahnını Aç / Dayandır</button>
+
+<audio id="music">
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<p style="margin-top:50px;">İnamıvıı qırmışamssa bura bassss.. 🥺</p>
+
+<button onclick="showPhoto()">Bura Bas</button>
+
+<div id="photoSection">
+    <img src="sekil.jpg">
+    <p style="margin-top:20px;">
+        Diməliiii dadaşşşş yaxşşş məzələnirəmmm Mənimmmm Həyatımmmm <br>
+Hərseyimmmm Bayaca(mmmmmmmm) <br>
+Gülümmmmmmmmmmmmmmm🤍 Səni kainatlarrrr hətta onlardan bəlkədə dahaaa çoxxxxxx <br>
+sevrəmmmm🤍 Bilirəmm uje beynivəə bir şübhə Girib qurmusan uje <br>
+hərşeiiii nenirəmsə eliyimmm qurduğlarıvı dəyişənmərəmmm bəlkədəə <br>
+amaa bunu bil kii səni sevdiyim kimi heçç kimi sevə bilmərəmmm🫠🤍 sən mənmm Hərşeimmmsən <br>
+mən sənnənn nəfəs alırammm səni hərr şeydənn hər kəsdənn çooooooooooo♾️xxxx sevirəmmmm🫠 <br>
+səndən başqaa heç kiminnn yanımda olub olmamasıdaa veciməə deill bu həqiqətən belədiii🫠 <br>
+bilirəm həqiqən qırmışamm sənii🫠... necə düzəldərəm bilmirəmm bildiyimmmm tək şey varrrr <br>
+o daaa mənnn səniiii həqiqətənnnn ♾️ sevirəmmmmmmm hərr şeyyy üçünnn sənə olan sevGim qədər <br>
+üzrrr istirəmmmmm vəəəəəə səniiiii sevrəmmmm Bayacammmmmmmmmmmmmmmmm Yaxşııııı Kiiiiiiii <br>
+Varımmmmmmmmmmmsannnn aşkooooooootoşkommmmmm canımmmm Bajıııııımmmmmmmmm🫠🤍 <br>
+    </p>
+</div>
+
+</div>
+
+<script>
+var audio = document.getElementById("music");
+
+function toggleMusic(){
+    if(audio.paused){
+        audio.play().catch(function(){
+            alert("Mahnı açılmadı. music.mp3 faylını yoxla.");
+        });
+    }else{
+        audio.pause();
+    }
+}
+
+function showPhoto(){
+    document.getElementById("photoSection").style.display="block";
+}
+</script>
+
+</body>
+</html>
